@@ -1,0 +1,7 @@
+number,value,low,high
+response,0.56789,0.369533,1.32901
+decay,0.196223,0.112037,0.384516
+ceiling,6550.71,3500,1e+06
+best steady budget at a margin of 0.4,171.882,0,306.907
+best steady budget at a margin of 0.6,719.214,506.876,1509.66
+best steady budget at a margin of 0.8,1180.64,699.673,3647.14

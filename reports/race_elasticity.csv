@@ -1,0 +1,8 @@
+model,mean_elasticity,typical_miss
+one series for the chain,-2.7296,3.23503
+store by store,-2.38895,2.70725
+"everyday prices, sales apart",-0.931946,1.26648
+"everyday prices, every week for itself",-0.777521,0.675047
+"the model, without this category's test",-0.23116,0.127251
+mean of the other tests,-0.227615,0.130315
+nobody reacts,0,0.259568

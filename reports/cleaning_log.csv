@@ -1,0 +1,10 @@
+rule,what was wrong,what was done,what it could bend,counted in,touched,share
+suspect,The university itself marked the row as not to be trusted,Left out,"Little: 1.5% of the rows, spread over all stores",rows of the original,2629336,0.014861246617640315
+unsold,"Nothing was sold, so the price stands as zero","Left out of the prices, since a zero here is an empty shelf label","A price that nobody paid is unknown, so rare products count less",rows of the original,75828886,0.4285917720621986
+typing_error,A price more than 4 times above or below the usual one of that product and year,Left out,A real clearance sale of 75% off would be lost too,rows of the original,5983,3.381646108117867e-05
+bundles,"A price for several pieces, such as 3 for $2",Divided by the number of pieces,"None. Left as it was, two thirds of a dollar would look like two dollars",rows of the original,1250404,0.007067397326048828
+unknown_code,A deal code that the manual doesn't explain,"Kept, and counted as a deal","The strength of promotions, if the code means something else",rows of the original,303867,0.00171748396780119
+impossible_margin,"A margin of 100% or more, up or down","The sale stays, its margin is left out",None were found,rows of the original,0,0.0
+thin,A store whose records are nearly empty that week,"Marked, and used by no model",The first and last weeks of a store,weeks of a store and category,2442,0.0029510502693649078
+copied,A week that is an exact copy of one nearby,"Marked, and used by no model","Without this mark, prices of the experiment would appear in weeks after it",weeks of a store and category,34347,0.041506848321816746
+gap,A category that lost many of its products in all stores at once,"Marked, and used by no model","Without this mark, beer would seem to lose half of its customers in 1995",weeks of a store and category,18529,0.02239148666710171

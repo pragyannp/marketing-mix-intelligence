@@ -1,0 +1,17 @@
+# The exact versions the results were made with
+arviz==0.23.4
+duckdb==1.5.3
+fastapi==0.136.1
+lightgbm==4.6.0
+matplotlib==3.10.8
+numba==0.64.0
+numpy==2.4.6
+nutpie==0.16.8
+pandas==3.0.3
+pyarrow==19.0.1
+pydantic==2.13.3
+pymc==5.28.5
+scikit-learn==1.9.0
+scipy==1.17.1
+threadpoolctl==3.6.0
+uvicorn==0.46.0

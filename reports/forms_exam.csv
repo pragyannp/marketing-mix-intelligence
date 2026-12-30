@@ -1,0 +1,15 @@
+model,settings,rmse,categories,left_out
+boosted trees,by hand,0.19079,24,cig sha
+boosted trees,searched,0.196004,24,cig sha
+flattening,by hand,0.193825,24,cig sha
+flattening,searched,0.174708,24,cig sha
+"flattening, carried over",by hand,0.203902,24,cig sha
+"flattening, carried over",searched,0.176027,24,cig sha
+"flattening, with a dip",by hand,0.189236,24,cig sha
+"flattening, with a dip",searched,0.175721,24,cig sha
+no promotions,by hand,0.207924,24,cig sha
+no promotions,searched,0.201044,24,cig sha
+same week a year ago,none,0.267935,24,cig sha
+straight line,by hand,0.193789,24,cig sha
+straight line,searched,0.17518,24,cig sha
+the Bayesian model,none,0.183409,24,cig sha

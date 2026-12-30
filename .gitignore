@@ -1,0 +1,11 @@
+# The original data (see data/README.md) and everything that is built from it
+data/raw/*
+!data/raw/.gitkeep
+artifacts/
+
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.venv/

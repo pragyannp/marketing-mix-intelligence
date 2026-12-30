@@ -1,0 +1,12 @@
+trait,much lower,lower,left alone,higher,p
+income around the store (log),10.4785,10.6447,10.65,10.5706,0.366678
+share with a degree,0.21398,0.234278,0.240305,0.188351,0.466964
+share over 60,0.194098,0.17285,0.177675,0.158489,0.573992
+share of Black and Hispanic residents,0.265797,0.141916,0.131998,0.164901,0.304129
+people in a household,2.606,2.66274,2.64436,2.7237,0.697713
+distance and density (manual),0.000661285,0.00124167,0.00113104,0.00102165,0.478737
+share without a car,0.196872,0.0889678,0.11144,0.09913,0.179957
+distance to the nearest warehouse store,6.73169,5.77103,4.7724,3.97508,0.185975
+distance to the five nearest supermarkets,2.02196,2.20654,2.01945,2.19043,0.762686
+volume before (log),11.3043,11.2159,11.3401,11.2762,0.394452
+drift of the volume before,0.043051,-0.0172787,0.0209913,-0.0257432,0.114379

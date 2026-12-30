@@ -1,0 +1,28 @@
+what,period,group,change,se,share_of_shuffles_as_strong
+price,during the experiment,much lower,-0.0729919,0.00350964,0
+price,during the experiment,lower,-0.0509335,0.00375636,0
+price,during the experiment,higher,0.0392033,0.0028771,0
+price,the year after it,much lower,0.00536486,0.00404763,0.32925
+price,the year after it,lower,0.00355992,0.00336331,0.31825
+price,the year after it,higher,0.000677247,0.00374157,0.87725
+price,the last ten weeks of that year,much lower,0.00565249,0.00410988,0.35575
+price,the last ten weeks of that year,lower,0.00348356,0.00367173,0.36425
+price,the last ten weeks of that year,higher,0.000729445,0.00378801,0.87375
+volume,during the experiment,much lower,0.0276907,0.0196816,0.26775
+volume,during the experiment,lower,0.00449249,0.0185358,0.813
+volume,during the experiment,higher,-0.0322811,0.0243938,0.16575
+volume,the year after it,much lower,0.00399202,0.0286746,0.90425
+volume,the year after it,lower,0.00991003,0.0223342,0.67775
+volume,the year after it,higher,-0.0628126,0.0362191,0.053
+volume,the last ten weeks of that year,much lower,0.0081635,0.0338258,0.837
+volume,the last ten weeks of that year,lower,0.0431028,0.0350556,0.2345
+volume,the last ten weeks of that year,higher,-0.0151561,0.0458947,0.71325
+margin,during the experiment,much lower,-0.240373,0.03009,0
+margin,during the experiment,lower,-0.195394,0.0331903,0
+margin,during the experiment,higher,0.113691,0.0342298,0.00575
+margin,the year after it,much lower,0.0405664,0.0327881,0.2825
+margin,the year after it,lower,0.0175837,0.0254455,0.50025
+margin,the year after it,higher,-0.0555936,0.0426981,0.14375
+margin,the last ten weeks of that year,much lower,0.0250515,0.0349762,0.553
+margin,the last ten weeks of that year,lower,0.0328569,0.0362863,0.371
+margin,the last ten weeks of that year,higher,-0.0155274,0.0509995,0.72875

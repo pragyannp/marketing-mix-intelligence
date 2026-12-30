@@ -1,0 +1,9 @@
+number,middle,low,high
+"price, the true effect",-0.233087,-0.396064,-0.066341
+"price, how far categories differ",0.048388,0.00560632,0.117909
+bend of the history,-1.33672,-1.81283,-0.843726
+"bend, how far categories differ",1.2492,0.89842,1.70133
+lift of a strong promotion week,0.215901,0.174698,0.255978
+how soon it flattens,1.82066,1.33692,2.37236
+the weeks afterwards,-0.0425528,-0.0582623,-0.0280486
+error of the whole experiment,0.00615329,-0.152652,0.164341

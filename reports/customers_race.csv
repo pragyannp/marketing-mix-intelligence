@@ -1,0 +1,5 @@
+model,promised,real,typical_miss,miss,pairs,households
+everybody the same,0.50683,0.506896,1.13463,0.715912,13196,771
+goes on as before,0.624622,0.506896,1.32212,0.682659,13196,771
+table of similar cases,0.517983,0.506896,1.00388,0.633165,13196,771
+BG/NBD,0.540756,0.506896,1.00302,0.639116,13196,771

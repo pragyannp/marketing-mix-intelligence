@@ -1,0 +1,14 @@
+topic,what,value,sign,limit,passed
+The price effect,"Miss of the margin in the experiment, against the best ordinary regression",0.703876,<=,0.85,True
+The price effect,How often the 90% range holds for a category whose own test was hidden,0.869565,>=,0.85,True
+The price effect,"Placebo: categories that weren't in the experiment, in standard errors",1.31691,<=,2,True
+The price effect,"Placebo: the same prices, pretended for other weeks, in standard errors",1.02933,<=,2,True
+The weekly forecast,"Error in the unseen year, against the same week a year ago",0.655834,<=,0.8,True
+The weekly forecast,How often the calibrated 90% range holds in the unseen year,0.924418,>=,0.85,True
+The sampler,Largest R-hat,1.01,<=,1.02,True
+The sampler,Draws that diverged,0,<=,0,True
+The households,"Later purchases, promised against real",0.0667987,<=,0.1,True
+The households,"Later dollars, promised against real",0.0222294,<=,0.1,True
+The households,A display still shows an effect after its placebo is taken off (in points),0.109389,>=,0,True
+The alarm,Weeks until it notices that half the beer has gone (week 318),2,<=,4,True
+The alarm,"Alarms in a year, over all 28 categories",3.18367,<=,5,True

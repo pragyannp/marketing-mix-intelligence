@@ -1,0 +1,16 @@
+maker_pays,plan,discount_dollars,margin_dollars,usual_margin
+0,no promotions,0,3.41635e-11,1.26819e+06
+0,today,470996,-258715,1.26819e+06
+0,shared out anew,470971,-183514,1.26819e+06
+0.25,no promotions,0,3.41635e-11,1.26819e+06
+0.25,today,470996,-140966,1.26819e+06
+0.25,shared out anew,470971,-65771.5,1.26819e+06
+0.5,no promotions,0,3.41635e-11,1.26819e+06
+0.5,today,470996,-23217.3,1.26819e+06
+0.5,shared out anew,470971,51971.2,1.26819e+06
+0.75,no promotions,0,3.41635e-11,1.26819e+06
+0.75,today,470996,94531.8,1.26819e+06
+0.75,shared out anew,470971,169714,1.26819e+06
+1,no promotions,0,3.41635e-11,1.26819e+06
+1,today,470996,212281,1.26819e+06
+1,shared out anew,470971,287457,1.26819e+06

@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "marketing-mix-intelligence"
+version = "1.0.0"
+description = "A marketing mix model that has read a real experiment: what prices, promotions and messages do, and what only looks like it."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = ["arviz>=0.20", "duckdb>=1.1", "fastapi>=0.115", "lightgbm>=4.5", "matplotlib>=3.9", "numba>=0.60", "numpy>=2.0", "nutpie>=0.13", "pandas>=2.2", "pyarrow>=17", "pydantic>=2.8", "pymc>=5.20", "scikit-learn>=1.5", "scipy>=1.13", "threadpoolctl>=3.5", "uvicorn>=0.30"]
+
+[project.optional-dependencies]
+dev = ["httpx>=0.27", "ipykernel>=6.29", "jupyterlab>=4.2", "pytest>=8", "ruff>=0.6"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+marketing_mix = ["assets/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 180
+extend-exclude = ["notebooks"]
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "SIM", "C4", "RUF", "NPY", "PD"]
+ignore = ["E731", "PD010", "PD013", "RUF001", "RUF002", "RUF003", "PD011", "E741", "B905", "B023"]
+
+[tool.ruff.lint.pycodestyle]
+max-line-length = 260

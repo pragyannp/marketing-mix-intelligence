@@ -1,0 +1,113 @@
+category,version,elasticity,se
+ana,one series for the chain,-1.40667,0.420711
+ana,store by store,-1.19233,0.138504
+ana,"everyday prices, sales apart",-0.920516,0.230814
+ana,"everyday prices, every week for itself",-1.02922,0.491756
+ber,one series for the chain,-3.32103,0.534616
+ber,store by store,-3.26922,0.130445
+ber,"everyday prices, sales apart",-1.04367,0.220279
+ber,"everyday prices, every week for itself",-0.0131992,0.529625
+bjc,one series for the chain,-3.35521,0.726032
+bjc,store by store,-2.68672,0.196879
+bjc,"everyday prices, sales apart",-0.863286,0.165092
+bjc,"everyday prices, every week for itself",-0.790813,0.231965
+cer,one series for the chain,-0.572917,0.218223
+cer,store by store,-0.618476,0.108979
+cer,"everyday prices, sales apart",-0.298792,0.10255
+cer,"everyday prices, every week for itself",-0.844623,0.199921
+che,one series for the chain,-1.72611,0.407249
+che,store by store,-1.73127,0.0938646
+che,"everyday prices, sales apart",-0.107444,0.117387
+che,"everyday prices, every week for itself",-0.775237,0.36094
+cig,one series for the chain,4.0375,1.57845
+cig,store by store,2.29718,0.298846
+cig,"everyday prices, sales apart",2.29718,0.298846
+cig,"everyday prices, every week for itself",0.151533,0.397558
+coo,one series for the chain,-3.72948,0.699586
+coo,store by store,-3.66546,0.0839967
+coo,"everyday prices, sales apart",-0.995,0.137608
+coo,"everyday prices, every week for itself",-1.24348,0.200855
+cra,one series for the chain,-2.83009,0.380492
+cra,store by store,-2.57041,0.0831299
+cra,"everyday prices, sales apart",-1.3189,0.170681
+cra,"everyday prices, every week for itself",0.0405701,0.326478
+cso,one series for the chain,-3.03971,0.682762
+cso,store by store,-2.54699,0.147126
+cso,"everyday prices, sales apart",-1.04142,0.213362
+cso,"everyday prices, every week for itself",-1.11079,0.427118
+did,one series for the chain,-5.98354,0.851361
+did,store by store,-4.25538,0.162717
+did,"everyday prices, sales apart",-0.69673,0.204016
+did,"everyday prices, every week for itself",-0.892682,0.228705
+fec,one series for the chain,-2.07829,0.324227
+fec,store by store,-1.53891,0.176841
+fec,"everyday prices, sales apart",-0.0995479,0.342658
+fec,"everyday prices, every week for itself",-0.377682,0.442992
+frd,one series for the chain,-4.56791,0.441892
+frd,store by store,-4.21016,0.0880316
+frd,"everyday prices, sales apart",-0.896111,0.284837
+frd,"everyday prices, every week for itself",-1.01123,0.332013
+fre,one series for the chain,-5.35554,0.406354
+fre,store by store,-5.172,0.0788854
+fre,"everyday prices, sales apart",-2.69727,0.182788
+fre,"everyday prices, every week for itself",-1.25599,0.27026
+frj,one series for the chain,-2.17821,0.293045
+frj,store by store,-1.87449,0.0847836
+frj,"everyday prices, sales apart",-0.368635,0.0912094
+frj,"everyday prices, every week for itself",-0.555533,0.130741
+fsf,one series for the chain,-3.03218,0.672621
+fsf,store by store,-2.57412,0.178896
+fsf,"everyday prices, sales apart",-1.20413,0.29654
+fsf,"everyday prices, every week for itself",-1.15362,0.467532
+gro,one series for the chain,-2.6158,0.601064
+gro,store by store,-2.04133,0.144574
+gro,"everyday prices, sales apart",-0.544403,0.307563
+gro,"everyday prices, every week for itself",0.25253,0.532464
+lnd,one series for the chain,-4.04131,0.436795
+lnd,store by store,-3.65561,0.0956004
+lnd,"everyday prices, sales apart",-2.57763,0.106259
+lnd,"everyday prices, every week for itself",-1.2307,0.196111
+oat,one series for the chain,-4.25131,0.191396
+oat,store by store,-3.54913,0.0766281
+oat,"everyday prices, sales apart",-1.66985,0.0965827
+oat,"everyday prices, every week for itself",-0.453695,0.120356
+ptw,one series for the chain,0.0862733,0.371422
+ptw,store by store,-0.238192,0.110126
+ptw,"everyday prices, sales apart",0.758187,0.14769
+ptw,"everyday prices, every week for itself",-0.759699,0.253149
+rfj,one series for the chain,-1.33538,0.256296
+rfj,store by store,-1.26506,0.0621144
+rfj,"everyday prices, sales apart",-0.676956,0.0637295
+rfj,"everyday prices, every week for itself",-0.447285,0.114192
+sdr,one series for the chain,-1.48817,0.360439
+sdr,store by store,-1.52923,0.0444173
+sdr,"everyday prices, sales apart",-1.16048,0.0614814
+sdr,"everyday prices, every week for itself",-0.411146,0.229427
+sha,one series for the chain,-2.07826,0.42502
+sha,store by store,-1.54816,0.262094
+sha,"everyday prices, sales apart",-1.08966,0.796676
+sha,"everyday prices, every week for itself",1.51792,1.10988
+sna,one series for the chain,-3.64534,0.27883
+sna,store by store,-3.30971,0.0919022
+sna,"everyday prices, sales apart",-0.794242,0.246746
+sna,"everyday prices, every week for itself",-0.543379,0.279511
+soa,one series for the chain,-3.69221,0.579262
+soa,store by store,-2.95742,0.254372
+soa,"everyday prices, sales apart",-2.19761,0.355625
+soa,"everyday prices, every week for itself",-0.868379,0.772023
+tbr,one series for the chain,0.0693772,0.328853
+tbr,store by store,-0.159907,0.0743811
+tbr,"everyday prices, sales apart",0.891709,0.201891
+tbr,"everyday prices, every week for itself",-1.24942,0.299799
+tna,one series for the chain,-5.10597,0.857556
+tna,store by store,-3.4305,0.179929
+tna,"everyday prices, sales apart",-1.8816,0.196654
+tna,"everyday prices, every week for itself",-0.859674,0.20053
+tpa,one series for the chain,-1.53184,0.326481
+tpa,store by store,-1.33025,0.0862496
+tpa,"everyday prices, sales apart",-0.580955,0.167094
+tpa,"everyday prices, every week for itself",-0.621453,0.256376
+tti,one series for the chain,-2.59111,0.608428
+tti,store by store,-2.51187,0.120954
+tti,"everyday prices, sales apart",-0.753297,0.120878
+tti,"everyday prices, every week for itself",-1.22666,0.19027

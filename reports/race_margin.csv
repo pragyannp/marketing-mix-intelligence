@@ -1,0 +1,8 @@
+model,miss_points,worse_than_the_model,low,high,categories,left_out
+one series for the chain,14.8587,11.6867,7.41848,16.3172,22,sdr
+store by store,12.6278,9.45585,5.99044,13.2944,22,sdr
+"everyday prices, sales apart",5.77767,2.60568,0.887049,4.56201,22,sdr
+"everyday prices, every week for itself",4.50646,1.33448,0.576849,2.09383,22,sdr
+"the model, without this category's test",3.17199,0,0,0,22,sdr
+mean of the other tests,3.17293,0.000941531,-0.00543555,0.00751271,22,sdr
+nobody reacts,3.17985,0.00786836,-0.302069,0.318552,22,sdr

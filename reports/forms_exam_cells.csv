@@ -1,0 +1,337 @@
+category,rmse,model,settings
+ana,0.103165,same week a year ago,none
+bjc,0.234722,same week a year ago,none
+cer,0.231355,same week a year ago,none
+che,0.19456,same week a year ago,none
+coo,0.296345,same week a year ago,none
+cra,0.272713,same week a year ago,none
+did,0.314733,same week a year ago,none
+fec,0.178494,same week a year ago,none
+frd,0.434699,same week a year ago,none
+fre,0.420009,same week a year ago,none
+frj,0.362644,same week a year ago,none
+fsf,0.194349,same week a year ago,none
+gro,0.238476,same week a year ago,none
+lnd,0.394019,same week a year ago,none
+oat,0.378574,same week a year ago,none
+ptw,0.178621,same week a year ago,none
+rfj,0.244144,same week a year ago,none
+sdr,0.347725,same week a year ago,none
+sna,0.20402,same week a year ago,none
+soa,0.133078,same week a year ago,none
+tbr,0.135964,same week a year ago,none
+tna,0.336853,same week a year ago,none
+tpa,0.148623,same week a year ago,none
+tti,0.45255,same week a year ago,none
+ana,0.0847862,no promotions,searched
+bjc,0.236118,no promotions,searched
+cer,0.179173,no promotions,searched
+che,0.180371,no promotions,searched
+coo,0.202192,no promotions,searched
+cra,0.234009,no promotions,searched
+did,0.242121,no promotions,searched
+fec,0.115712,no promotions,searched
+frd,0.274368,no promotions,searched
+fre,0.311782,no promotions,searched
+frj,0.265671,no promotions,searched
+fsf,0.17187,no promotions,searched
+gro,0.147754,no promotions,searched
+lnd,0.354036,no promotions,searched
+oat,0.237058,no promotions,searched
+ptw,0.154557,no promotions,searched
+rfj,0.173405,no promotions,searched
+sdr,0.267463,no promotions,searched
+sna,0.182991,no promotions,searched
+soa,0.117234,no promotions,searched
+tbr,0.097017,no promotions,searched
+tna,0.255172,no promotions,searched
+tpa,0.111265,no promotions,searched
+tti,0.228936,no promotions,searched
+ana,0.0771739,no promotions,by hand
+bjc,0.229029,no promotions,by hand
+cer,0.217526,no promotions,by hand
+che,0.207329,no promotions,by hand
+coo,0.2127,no promotions,by hand
+cra,0.266231,no promotions,by hand
+did,0.258654,no promotions,by hand
+fec,0.11307,no promotions,by hand
+frd,0.29124,no promotions,by hand
+fre,0.334814,no promotions,by hand
+frj,0.220886,no promotions,by hand
+fsf,0.178147,no promotions,by hand
+gro,0.152049,no promotions,by hand
+lnd,0.361088,no promotions,by hand
+oat,0.228777,no promotions,by hand
+ptw,0.135181,no promotions,by hand
+rfj,0.172877,no promotions,by hand
+sdr,0.28802,no promotions,by hand
+sna,0.16771,no promotions,by hand
+soa,0.111298,no promotions,by hand
+tbr,0.197637,no promotions,by hand
+tna,0.241422,no promotions,by hand
+tpa,0.104594,no promotions,by hand
+tti,0.222727,no promotions,by hand
+ana,0.0681276,straight line,searched
+bjc,0.20325,straight line,searched
+cer,0.126829,straight line,searched
+che,0.129035,straight line,searched
+coo,0.199158,straight line,searched
+cra,0.186741,straight line,searched
+did,0.186235,straight line,searched
+fec,0.086553,straight line,searched
+frd,0.271749,straight line,searched
+fre,0.236237,straight line,searched
+frj,0.257139,straight line,searched
+fsf,0.13373,straight line,searched
+gro,0.183174,straight line,searched
+lnd,0.319466,straight line,searched
+oat,0.139544,straight line,searched
+ptw,0.138485,straight line,searched
+rfj,0.167204,straight line,searched
+sdr,0.288076,straight line,searched
+sna,0.149666,straight line,searched
+soa,0.0969974,straight line,searched
+tbr,0.0843814,straight line,searched
+tna,0.260366,straight line,searched
+tpa,0.103799,straight line,searched
+tti,0.188372,straight line,searched
+ana,0.0889403,straight line,by hand
+bjc,0.18806,straight line,by hand
+cer,0.147802,straight line,by hand
+che,0.192788,straight line,by hand
+coo,0.241947,straight line,by hand
+cra,0.254705,straight line,by hand
+did,0.230778,straight line,by hand
+fec,0.0904575,straight line,by hand
+frd,0.325144,straight line,by hand
+fre,0.301979,straight line,by hand
+frj,0.184822,straight line,by hand
+fsf,0.160636,straight line,by hand
+gro,0.181551,straight line,by hand
+lnd,0.351521,straight line,by hand
+oat,0.149792,straight line,by hand
+ptw,0.125885,straight line,by hand
+rfj,0.164645,straight line,by hand
+sdr,0.269864,straight line,by hand
+sna,0.138252,straight line,by hand
+soa,0.0845121,straight line,by hand
+tbr,0.219435,straight line,by hand
+tna,0.243819,straight line,by hand
+tpa,0.118288,straight line,by hand
+tti,0.195313,straight line,by hand
+ana,0.0682356,flattening,searched
+bjc,0.204496,flattening,searched
+cer,0.12713,flattening,searched
+che,0.129261,flattening,searched
+coo,0.19735,flattening,searched
+cra,0.186279,flattening,searched
+did,0.188333,flattening,searched
+fec,0.0861121,flattening,searched
+frd,0.27002,flattening,searched
+fre,0.236752,flattening,searched
+frj,0.250683,flattening,searched
+fsf,0.135828,flattening,searched
+gro,0.183046,flattening,searched
+lnd,0.320188,flattening,searched
+oat,0.132716,flattening,searched
+ptw,0.138562,flattening,searched
+rfj,0.167365,flattening,searched
+sdr,0.287668,flattening,searched
+sna,0.148762,flattening,searched
+soa,0.0973006,flattening,searched
+tbr,0.0845556,flattening,searched
+tna,0.259549,flattening,searched
+tpa,0.10401,flattening,searched
+tti,0.188804,flattening,searched
+ana,0.0887508,flattening,by hand
+bjc,0.191533,flattening,by hand
+cer,0.140214,flattening,by hand
+che,0.199345,flattening,by hand
+coo,0.238375,flattening,by hand
+cra,0.254241,flattening,by hand
+did,0.237285,flattening,by hand
+fec,0.0882584,flattening,by hand
+frd,0.321389,flattening,by hand
+fre,0.320487,flattening,by hand
+frj,0.174481,flattening,by hand
+fsf,0.16554,flattening,by hand
+gro,0.180816,flattening,by hand
+lnd,0.356803,flattening,by hand
+oat,0.126615,flattening,by hand
+ptw,0.125913,flattening,by hand
+rfj,0.165129,flattening,by hand
+sdr,0.273386,flattening,by hand
+sna,0.138269,flattening,by hand
+soa,0.0832532,flattening,by hand
+tbr,0.221315,flattening,by hand
+tna,0.242757,flattening,by hand
+tpa,0.120168,flattening,by hand
+tti,0.19747,flattening,by hand
+ana,0.0691355,"flattening, carried over",searched
+bjc,0.205563,"flattening, carried over",searched
+cer,0.127245,"flattening, carried over",searched
+che,0.131356,"flattening, carried over",searched
+coo,0.199488,"flattening, carried over",searched
+cra,0.185291,"flattening, carried over",searched
+did,0.190783,"flattening, carried over",searched
+fec,0.0852342,"flattening, carried over",searched
+frd,0.273959,"flattening, carried over",searched
+fre,0.247684,"flattening, carried over",searched
+frj,0.247814,"flattening, carried over",searched
+fsf,0.138078,"flattening, carried over",searched
+gro,0.185328,"flattening, carried over",searched
+lnd,0.323035,"flattening, carried over",searched
+oat,0.132707,"flattening, carried over",searched
+ptw,0.13823,"flattening, carried over",searched
+rfj,0.167949,"flattening, carried over",searched
+sdr,0.287358,"flattening, carried over",searched
+sna,0.148968,"flattening, carried over",searched
+soa,0.0982814,"flattening, carried over",searched
+tbr,0.0856839,"flattening, carried over",searched
+tna,0.262013,"flattening, carried over",searched
+tpa,0.105022,"flattening, carried over",searched
+tti,0.188441,"flattening, carried over",searched
+ana,0.0944366,"flattening, carried over",by hand
+bjc,0.202761,"flattening, carried over",by hand
+cer,0.150903,"flattening, carried over",by hand
+che,0.218827,"flattening, carried over",by hand
+coo,0.264007,"flattening, carried over",by hand
+cra,0.265854,"flattening, carried over",by hand
+did,0.248012,"flattening, carried over",by hand
+fec,0.0869155,"flattening, carried over",by hand
+frd,0.319976,"flattening, carried over",by hand
+fre,0.362486,"flattening, carried over",by hand
+frj,0.186292,"flattening, carried over",by hand
+fsf,0.171321,"flattening, carried over",by hand
+gro,0.18811,"flattening, carried over",by hand
+lnd,0.369955,"flattening, carried over",by hand
+oat,0.154038,"flattening, carried over",by hand
+ptw,0.128726,"flattening, carried over",by hand
+rfj,0.17083,"flattening, carried over",by hand
+sdr,0.282683,"flattening, carried over",by hand
+sna,0.145541,"flattening, carried over",by hand
+soa,0.0891184,"flattening, carried over",by hand
+tbr,0.221194,"flattening, carried over",by hand
+tna,0.248342,"flattening, carried over",by hand
+tpa,0.123279,"flattening, carried over",by hand
+tti,0.200044,"flattening, carried over",by hand
+ana,0.0657354,"flattening, with a dip",searched
+bjc,0.193319,"flattening, with a dip",searched
+cer,0.144178,"flattening, with a dip",searched
+che,0.122857,"flattening, with a dip",searched
+coo,0.209526,"flattening, with a dip",searched
+cra,0.215059,"flattening, with a dip",searched
+did,0.189734,"flattening, with a dip",searched
+fec,0.0894059,"flattening, with a dip",searched
+frd,0.278258,"flattening, with a dip",searched
+fre,0.247795,"flattening, with a dip",searched
+frj,0.256884,"flattening, with a dip",searched
+fsf,0.14128,"flattening, with a dip",searched
+gro,0.16327,"flattening, with a dip",searched
+lnd,0.322032,"flattening, with a dip",searched
+oat,0.120187,"flattening, with a dip",searched
+ptw,0.150543,"flattening, with a dip",searched
+rfj,0.166703,"flattening, with a dip",searched
+sdr,0.288936,"flattening, with a dip",searched
+sna,0.151074,"flattening, with a dip",searched
+soa,0.0929444,"flattening, with a dip",searched
+tbr,0.0970044,"flattening, with a dip",searched
+tna,0.216188,"flattening, with a dip",searched
+tpa,0.106689,"flattening, with a dip",searched
+tti,0.187701,"flattening, with a dip",searched
+ana,0.090791,"flattening, with a dip",by hand
+bjc,0.181577,"flattening, with a dip",by hand
+cer,0.151755,"flattening, with a dip",by hand
+che,0.190395,"flattening, with a dip",by hand
+coo,0.22615,"flattening, with a dip",by hand
+cra,0.239642,"flattening, with a dip",by hand
+did,0.228542,"flattening, with a dip",by hand
+fec,0.101346,"flattening, with a dip",by hand
+frd,0.315982,"flattening, with a dip",by hand
+fre,0.308787,"flattening, with a dip",by hand
+frj,0.17684,"flattening, with a dip",by hand
+fsf,0.164272,"flattening, with a dip",by hand
+gro,0.184259,"flattening, with a dip",by hand
+lnd,0.337129,"flattening, with a dip",by hand
+oat,0.130213,"flattening, with a dip",by hand
+ptw,0.132463,"flattening, with a dip",by hand
+rfj,0.158777,"flattening, with a dip",by hand
+sdr,0.262535,"flattening, with a dip",by hand
+sna,0.138047,"flattening, with a dip",by hand
+soa,0.0834987,"flattening, with a dip",by hand
+tbr,0.204467,"flattening, with a dip",by hand
+tna,0.212653,"flattening, with a dip",by hand
+tpa,0.115799,"flattening, with a dip",by hand
+tti,0.205735,"flattening, with a dip",by hand
+ana,0.100531,boosted trees,searched
+bjc,0.174817,boosted trees,searched
+cer,0.146131,boosted trees,searched
+che,0.130339,boosted trees,searched
+coo,0.222609,boosted trees,searched
+cra,0.257939,boosted trees,searched
+did,0.179318,boosted trees,searched
+fec,0.163708,boosted trees,searched
+frd,0.32162,boosted trees,searched
+fre,0.252439,boosted trees,searched
+frj,0.34194,boosted trees,searched
+fsf,0.134406,boosted trees,searched
+gro,0.282587,boosted trees,searched
+lnd,0.283513,boosted trees,searched
+oat,0.161567,boosted trees,searched
+ptw,0.14747,boosted trees,searched
+rfj,0.158762,boosted trees,searched
+sdr,0.298864,boosted trees,searched
+sna,0.133304,boosted trees,searched
+soa,0.0966146,boosted trees,searched
+tbr,0.108515,boosted trees,searched
+tna,0.260046,boosted trees,searched
+tpa,0.107871,boosted trees,searched
+tti,0.239179,boosted trees,searched
+ana,0.0817364,boosted trees,by hand
+bjc,0.181531,boosted trees,by hand
+cer,0.14408,boosted trees,by hand
+che,0.140879,boosted trees,by hand
+coo,0.223609,boosted trees,by hand
+cra,0.251244,boosted trees,by hand
+did,0.183273,boosted trees,by hand
+fec,0.143445,boosted trees,by hand
+frd,0.316143,boosted trees,by hand
+fre,0.248999,boosted trees,by hand
+frj,0.310521,boosted trees,by hand
+fsf,0.144629,boosted trees,by hand
+gro,0.240794,boosted trees,by hand
+lnd,0.252368,boosted trees,by hand
+oat,0.162958,boosted trees,by hand
+ptw,0.153288,boosted trees,by hand
+rfj,0.163505,boosted trees,by hand
+sdr,0.277282,boosted trees,by hand
+sna,0.149474,boosted trees,by hand
+soa,0.102384,boosted trees,by hand
+tbr,0.103409,boosted trees,by hand
+tna,0.246753,boosted trees,by hand
+tpa,0.11579,boosted trees,by hand
+tti,0.240867,boosted trees,by hand
+ana,0.0763688,the Bayesian model,none
+bjc,0.177297,the Bayesian model,none
+cer,0.173037,the Bayesian model,none
+che,0.192974,the Bayesian model,none
+coo,0.309642,the Bayesian model,none
+cra,0.128058,the Bayesian model,none
+did,0.170184,the Bayesian model,none
+fec,0.102702,the Bayesian model,none
+frd,0.289255,the Bayesian model,none
+fre,0.371248,the Bayesian model,none
+frj,0.173284,the Bayesian model,none
+fsf,0.141738,the Bayesian model,none
+gro,0.135577,the Bayesian model,none
+lnd,0.282786,the Bayesian model,none
+oat,0.128251,the Bayesian model,none
+ptw,0.124012,the Bayesian model,none
+rfj,0.164385,the Bayesian model,none
+sdr,0.284521,the Bayesian model,none
+sna,0.159158,the Bayesian model,none
+soa,0.0850192,the Bayesian model,none
+tbr,0.109546,the Bayesian model,none
+tna,0.320037,the Bayesian model,none
+tpa,0.107881,the Bayesian model,none
+tti,0.194861,the Bayesian model,none
